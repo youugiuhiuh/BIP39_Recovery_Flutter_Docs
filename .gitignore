@@ -1,0 +1,26 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv/
+env/
+venv/
+build/
+dist/
+
+# --- uv (Python 包管理器) ---
+# uv 会将依赖安装在 .venv 中，由于上面的 .venv/ 已涵盖，这里额外增加锁定文件说明
+# 通常建议提交 uv.lock 以保证团队版本一致，但如果你不想提交可以解开下行注释
+# uv.lock
+
+# --- MkDocs ---
+site/           # 编译生成的静态网页目录
+.cache/         # MkDocs 搜索插件或主题产生的缓存
+.ipynb_checkpoints/
+
+# --- 操作系统 ---
+.DS_Store
+Thumbs.db
+.vscode/        # 如果你使用 VS Code，可以忽略编辑器配置
+.idea/          # 如果你使用 PyCharm
